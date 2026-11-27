@@ -49,6 +49,9 @@ export default function Home() {
             Track spending, plan budgets and reach your savings goals in one simple app.
           </p>
           <WaitlistForm id="hero-email" />
+          <a href="/demo" className="mt-4 inline-block text-sm font-medium text-primary underline underline-offset-4">
+            Try the demo
+          </a>
 
           <Card className="mx-auto mt-14 max-w-xl text-left">
             <div className="flex items-baseline justify-between gap-3">
